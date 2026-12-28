@@ -243,3 +243,55 @@ else:
 # Use if, elif and else to handle different cases.
 # For division, check that the second number is not zero.
 # ============================================================
+
+# 1 
+
+num = int(input("Enter a number :"))
+if num>0:
+    print("Entered number is positive")
+elif num<0:
+    print("Entered number is negative")
+else:
+    print("Entered number is equal to 0")
+
+# 2
+
+age = int(input("Enter your age :"))
+if age<14 :
+    print("You are a child")
+elif age>=14 and age<18 :
+    print("You are a teenager")
+else :
+    print("You are an adult")
+
+# 3
+
+n1 = int(input("Enter first number : "))
+n2 = int(input("Enter second number : "))
+n3 = int(input("Enter third number : "))
+if n1>n2:
+    if n1>n3:
+        print(n1, "is the largest number")
+    else :
+        print(n3, "is the largest number")
+else :
+    if n2>n3 :
+        print(n2, "is the largest number")
+    else :
+        print(n3, "is the largest number")
+
+# 4
+
+n1 = int(input("Enter first number : "))
+n2 = int(input("Enter second number : "))
+op = input("Select operator : ")
+if op == '+' :
+    print("Addition : ", n1 + n2)
+elif op == '-' :
+    print("Subtraction : ", n1 - n2)
+elif op == '*' :
+    print("Multiplication : ", n1*n2)
+elif op == '/':
+    print("Division : ", n1/n2)
+else :
+    print("Invalid operator")
