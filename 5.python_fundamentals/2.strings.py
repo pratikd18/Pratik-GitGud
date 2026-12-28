@@ -46,6 +46,11 @@ print("Length:", len(text))
 
 # Try changing the text and checking its length.
 
+text = "Pratik Daidi"
+
+print("\n--- String Length ---")
+print("Text :",text)
+print("Length :", len(text))
 
 # ------------------------------------------------------------
 # 3. STRING INDEXING
@@ -250,3 +255,27 @@ print("Your username could be:", username)
 #
 # Try solving these before looking up the answers!
 # ============================================================
+
+# 1
+
+string = "Pratik"
+print("Length of the string :",len(string))
+
+# 2
+
+print("First character :", string[0])
+print("Last character :", string[-1])
+
+# 3
+
+print("Uppercase :", string.upper())
+print("Lowercase :", string.lower())
+
+# 4
+print("Reverse :", string[::-1])
+
+# 5
+
+sent = input("Enter a sentence :")
+print("Number of times 'a' appears :", sent.count("a"))
+
