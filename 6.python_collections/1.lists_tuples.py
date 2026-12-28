@@ -120,12 +120,18 @@ numbers = []
 for i in range(5):
     value = int(input(f"Enter number {i + 1}: "))
     # TODO: add value to the numbers list
+    numbers.append(value)
 
 
 print("List:", numbers)
 # TODO: print the largest number
+numbers.sort()
+print("Largest number : ", numbers[-1])
 # TODO: print the sum of all the numbers
-
+sum = 0
+for i in range(5) :
+    sum += numbers[i]
+print("Sum of all numbers in the list : ", sum)
 
 # ------------------------------------------------------------
 # BONUS CHALLENGE
@@ -135,3 +141,22 @@ print("List:", numbers)
 # 3. Store a student's name and roll number in a tuple and
 #    unpack it into two variables.
 # ============================================================
+
+# 1 
+
+print("Reverse order : ", numbers[::-1])
+
+# 2
+
+for i in numbers :
+    if i>5:
+        print(i)
+    else :
+        continue
+
+# 3
+
+info = ("Pratik",45)
+name,roll_no = info
+print(name,roll_no)
+
