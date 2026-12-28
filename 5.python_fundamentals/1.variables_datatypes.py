@@ -172,3 +172,26 @@ print("Your average marks are:", round(average, 2))
 # Try solving these before looking up the answers!
 # ============================================================
 
+# 1
+
+name = input("Enter your name : ")
+age = input("Enter your age : ")
+fav = input("Enter your favourite subject : ")
+
+# 2
+
+print("Name : ", name)
+print("Age : ", age)
+print("Favourite Subject :", fav)
+
+# 3
+
+n1 = int(input("Enter first number : "))
+n2 = int(input("Enter second number : "))
+print("Addition : ", n1 + n2)
+
+# 4
+
+l = float(input("Enter the height of rectanlge : "))
+b = float(input("Enter the breadth of rectangle : "))
+print("Area :", l*b)
