@@ -106,8 +106,13 @@ name = input("Enter your name: ")
 
 # TODO: open greeting.txt in write mode and write "Hello, <name>"
 
+with open("greetings.txt","w") as f:
+    f.write("Hello,", name)
+    
 # TODO: open greeting.txt in read mode and print its contents
 
+with open("greetings.txt","r") as f:
+    print(f.read())
 
 # ------------------------------------------------------------
 # YOUR TURN (MEDIUM): MINI DIARY
@@ -130,6 +135,8 @@ while True:
         break
 
     # TODO: open diary.txt in the right mode and write the line
+with open("diary.txt","w") as f:
+    diary.write(line,"\n"")
     #       (remember to add "\n" at the end)
 
 
@@ -146,3 +153,26 @@ print("\n--- Your Diary ---")
 # 3. Handle the case where the file does not exist yet
 #    (hint: try / except FileNotFoundError).
 # ============================================================
+
+# 1
+                
+num = 0
+with open("diary.txt","r") as f:
+    for line in f:
+        num+=1
+print(num)
+
+# 2
+word = input("Enter a word : ")
+with open("diary.txt","r") as f:
+    for line in f:
+        if word in line:
+            print(line)
+
+# 3
+
+try : 
+    with open("diary.txt","r") as f:
+        f.read()
+except FileNotFoundError :
+    print("diary.txt does not exist")
