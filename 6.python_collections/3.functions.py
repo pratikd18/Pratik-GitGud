@@ -123,6 +123,7 @@ print("\n--- Your Turn: Area of a Rectangle ---")
 
 def area_rectangle(length, breadth):
     # TODO: return the area of the rectangle
+    return length * breadth
     pass
 
 
@@ -147,8 +148,10 @@ print("\n--- Your Turn: Pass or Fail ---")
 
 def grade(marks, pass_mark=40):
     # TODO: return "Pass" or "Fail"
-    pass
-
+    if marks >= pass_mark :
+        return "Pass"
+    else :
+        return "False"
 
 marks = float(input("Enter your marks: "))
 print("With the default pass mark:", grade(marks))
@@ -164,3 +167,23 @@ print("With your pass mark:", grade(marks, custom))
 # 2. Write a lambda that cubes a number.
 # 3. Write a function that takes a list and returns its average.
 # ============================================================
+
+# 1
+
+def is_even(n):
+    if n % 2 == 0:
+        return "True"
+    else :
+        return "False"
+
+n = int(input("Enter an integer : "))
+print("Is ",n," even ? ", is_even(n))
+
+# 2 
+
+cb = lambda a : a*a*a
+a = int(input("Enter an integer : "))
+print("Cube of the number is ", cb(a))
+
+# 3
+
