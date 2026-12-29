@@ -184,6 +184,3 @@ print("Is ",n," even ? ", is_even(n))
 cb = lambda a : a*a*a
 a = int(input("Enter an integer : "))
 print("Cube of the number is ", cb(a))
-
-# 3
-
