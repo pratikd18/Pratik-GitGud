@@ -114,10 +114,17 @@ counts = {}
 
 for word in words:
     # TODO: increase the count of this word by 1 in the counts dictionary
-    pass
+    if word in counts:
+        counts[word] += 1
+    else :
+        counts[word] = 1
 
 print(counts)
 
+# 1
+
+top = max(counts, key=counts.get)
+print(top)
 
 # ------------------------------------------------------------
 # BONUS CHALLENGE
@@ -126,3 +133,5 @@ print(counts)
 # 2. Use a set to print how many different words there are.
 # 3. Ask for two sentences and print the words they share.
 # ============================================================
+
+
