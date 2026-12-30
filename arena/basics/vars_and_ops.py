@@ -1,25 +1,22 @@
 # declare some variables
 
 x = 10
-y = "5"
+y = 5  # integer shouldn't be enclosed in quotes 
 
-print(x+y) # come on think, this ain't javascript
+print(x+y) 
 
 num1 , num2 = 6 , 7
+result = num1 / num2
+print(round(result,2) # huh this shouldnt output 0, as a bonus can u also round to 2 decimal places?
 
-print(num1 // num2) # huh this shouldnt output 0, as a bonus can u also round to 2 decimal places?
-
-a , n = 1, 31
-
-for i in range(n):
-    a *= 2 # can you replace this loop with a one liner?
-
+a = 2**32
+print(a)
 
 # match the correct statements wrt bitwise operators
 
-print("AND operator:", " | ")
-print("OR operator:", " ^ ")
-print("XOR operator:", " & ")
+print("AND operator:", " & ")
+print("OR operator:", " | ")
+print("XOR operator:", " ^ ")
 
 
 
