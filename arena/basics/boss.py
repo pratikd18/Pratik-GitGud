@@ -1,21 +1,21 @@
 choice = 'y'
 
-while choice =='y' : # make 'Y' valid too
+while choice =='y' or choice == 'Y': # make 'Y' valid too
     try:
         # typecast the below 2 to a list
         
-        numbers =input("Enter the input numbers separated by spaces: ")
-        operators = input("Enter operators between them: ")
+        numbers = list((input("Enter the input numbers separated by spaces: "))
+        operators = list(input("Enter operators between them: "))
 
         # check length matching
 
-        if len(numbers) != len(operators): # this seems odd... u might say it's ... off by one
+        if len(numbers) != len(operators) - 1: # this seems odd... u might say it's ... off by one
             print("What u doin fam ? ") # replace wiht better message :)
             continue
         
-        flag = False # huh this seems inverted
+        flag = True # huh this seems inverted
         for i in range(len(numbers)): # indexing range fix
-            a, b, op = numbers[i-1], numbers[i], operators[i]
+            a, b, op = numbers[i], numbers[i+1], operators[i]
             # correct the ops
             match op:
                 case '+':
