@@ -4,7 +4,7 @@ while choice =='y' or choice == 'Y': # make 'Y' valid too
     try:
         # typecast the below 2 to a list
         
-        numbers = list((input("Enter the input numbers separated by spaces: ").split())
+        numbers = list(input("Enter the input numbers separated by spaces: ").split())
         operators = list(input("Enter operators between them: ").split())
 
         # check length matching
