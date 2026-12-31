@@ -4,13 +4,13 @@ while choice =='y' or choice == 'Y': # make 'Y' valid too
     try:
         # typecast the below 2 to a list
         
-        numbers = list((input("Enter the input numbers separated by spaces: "))
-        operators = list(input("Enter operators between them: "))
+        numbers = list((input("Enter the input numbers separated by spaces: ").split())
+        operators = list(input("Enter operators between them: ").split())
 
         # check length matching
 
         if len(numbers) != len(operators) - 1: # this seems odd... u might say it's ... off by one
-            print("What u doin fam ? ") # replace wiht better message :)
+            print("Not enough operators to perform calculations ") # replace wiht better message :)
             continue
         
         flag = True # huh this seems inverted
